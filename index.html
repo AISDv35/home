@@ -1,42 +1,184 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
-  >
+  <title>ATriangle Group | One Vision. Three Wings.</title>
 
-  <title>ATriangle Group</title>
+  <meta name="description" content="ATriangle Group is a diversified Bangladeshi group bringing together renewable energy, academic and skill development, and smart commerce through three specialized wings.">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <link rel="canonical" href="https://www.atrianglegroup.com/">
+
+  <meta name="theme-color" content="#0b1424">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ATriangle Group">
+  <meta property="og:title" content="ATriangle Group | One Vision. Three Wings.">
+  <meta property="og:description" content="Renewable energy, education and skills, and smart commerce under one connected group vision.">
+  <meta property="og:url" content="https://www.atrianglegroup.com/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ATriangle Group">
+  <meta name="twitter:description" content="One Vision. Three Wings.">
+
+  <!-- Google Search Console verification:
+       Add Google's verification meta tag here when provided. -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ATriangle Group",
+    "url": "https://www.atrianglegroup.com/",
+    "description": "A diversified Bangladeshi group working across renewable energy, academic and skill development, and commerce.",
+    "telephone": "+8801401250248",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Bangladesh"
+    }
+  }
+  </script>
 
   <style>
-    html,
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background: #ffffff;
+      font-family: Arial, sans-serif;
+      background: #0b1424;
+      color: #ffffff;
+    }
+
+    .intro {
+      padding: 48px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #101f36, #0b1424);
+    }
+
+    .intro h1 {
+      margin: 0 0 12px;
+      font-size: clamp(30px, 5vw, 48px);
+      color: #f4c542;
+    }
+
+    .intro h2 {
+      margin: 0 0 18px;
+      font-size: 20px;
+      font-weight: 500;
+    }
+
+    .intro p {
+      max-width: 850px;
+      margin: 0 auto;
+      line-height: 1.8;
+      color: #d7dfeb;
+    }
+
+    .wings {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .wings a {
+      display: inline-block;
+      padding: 12px 20px;
+      border: 1px solid #d5ad36;
+      border-radius: 7px;
+      color: #f4c542;
+      text-decoration: none;
+    }
+
+    .wings a:hover {
+      background: #f4c542;
+      color: #0b1424;
+    }
+
+    .portal-title {
+      padding: 18px;
+      text-align: center;
+      color: #f4c542;
+      font-weight: bold;
     }
 
     iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
       display: block;
+      width: 100%;
+      height: 100vh;
+      min-height: 700px;
+      border: 0;
+      background: #ffffff;
+    }
+
+    footer {
+      padding: 22px;
+      text-align: center;
+      color: #b8c3d3;
+      font-size: 13px;
     }
   </style>
 </head>
 
 <body>
 
-  <iframe
-    src="https://script.google.com/macros/s/AKfycbx1eKE82S-APvxfdHhB29MNKyWTQslizgnDJLE_Dc7lKe1b6YvIOP1AvZop8gfbtyiK/exec"
-    allow="camera; microphone; geolocation"
-    referrerpolicy="no-referrer-when-downgrade">
-  </iframe>
+  <header class="intro">
+    <h1>ATriangle Group</h1>
+    <h2>One Vision. Three Wings.</h2>
+
+    <p>
+      ATriangle Group is a diversified Bangladeshi group
+      bringing together renewable energy, academic and
+      skill development, and smart commerce under one
+      forward-looking platform. Each specialized wing
+      works with its own focus while contributing to
+      the broader vision of the Group.
+    </p>
+
+    <nav class="wings" aria-label="ATriangle Group wings">
+      <a href="https://atriangle-solar.github.io/home/">
+        ATriangle Solar
+      </a>
+
+      <a href="https://aisdv35.github.io/AISD/">
+        ATriangle Institute
+      </a>
+
+      <a href="https://atriangle-group.github.io/all-mart/">
+        ALL Mart
+      </a>
+    </nav>
+  </header>
+
+  <div class="portal-title">
+    ATriangle Group — Official Website
+  </div>
+
+  <main>
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbx1eKE82S-APvxfdHhB29MNKyWTQslizgnDJLE_Dc7lKe1b6YvIOP1AvZop8gfbtyiK/exec"
+      title="ATriangle Group Official Website Portal"
+      allow="camera; microphone; geolocation"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </main>
+
+  <footer>
+    © <span id="year"></span> ATriangle Group.
+    All Rights Reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
 
 </body>
 </html>
